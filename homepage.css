@@ -1,0 +1,154 @@
+html, body{ 
+  margin:0; 
+  padding:0;  
+  background-color: aliceblue; 
+  background-size: cover; 
+  background-position: center; 
+  flex-wrap: wrap; } 
+  /*nav bar*/
+  .navigation{ 
+    align-items: center; 
+    background-color: rgba(2, 41, 141, 0.757); 
+    color: white; 
+    font-family: sans-serif; 
+    font-size: 15px; } 
+  .logo{ 
+    justify-content: center; 
+  }
+  img{ 
+    width:130px; 
+    height: 90px;
+   justify-content: center; 
+  }
+  @media (max-width: 600px);
+   .navigation, ul { 
+    text-align:center;
+     align-items: center; 
+     left:300px;
+     display:flex; /* displayed horizonatally */ justify-content: center; 
+     gap: 30px; 
+     height: 80px;
+    width: 100%; 
+    list-style: none; /*removes bullets*/ 
+      margin: 0; 
+ } 
+  .booking-box{ 
+    box-sizing: border-box;
+    border: 1px solid #dccdcd; 
+    border-radius: 20px; 
+    width:90px; 
+    height: 20px; 
+    text-align: center; 
+    background-color: rgba(26, 26, 65, 0.661); transition: 0.3s; margin-top:auto;
+    } 
+  .booking-box:hover{ background-color: rgb(201, 138, 30); 
+  }
+  /* invitation section*/ 
+  .invitation{ 
+  text-align: center;
+  padding: 50px; 
+  font-size: 25px; 
+  border-bottom: 1px solid;
+  background-color: rgb(119, 178, 195); color: white; font-family: sans-serif; 
+  } 
+ .plogo{ 
+  font-size: 15px;
+  text-align:center; 
+  padding: 10px; 
+  font-weight:lighter; 
+  font-family: sans-serif; 
+   } 
+  .search-bar input { 
+  padding: 15px; 
+  border: 2px solid #ccc; 
+  border-radius: 8px 0 0 8px; /* rounded only on the left */ 
+  outline: none; 
+  width: 200px; /* size of the box */ font-size: 1rem;
+  } 
+  .search-button{ 
+  background-color:rgba(26, 26, 65, 0.661); border-radius: 10px;
+  width:100px; 
+  border-width:0.5px; 
+  color:white; 
+  width: 100px; 
+  height:40px;
+  margin: 8px;
+  }
+  .search-button:hover
+  { background-color:rgb(201, 138, 30); 
+  } 
+  /*destination section*/
+  .destinations{
+    text-align: center; 
+    align-items: center;
+    font-size: 15px; color: rgb(82, 80, 80); font-family: sans-serif; 
+    font-weight: lighter; 
+    } 
+    .dcontainer{ 
+   align-items: center;
+   display: flex;
+   justify-content: center;
+   gap:30px; 
+   } 
+    .box{ 
+box-sizing: border-box;
+border: 0.5px solid;
+border-radius: 10px; 
+border-color: white; 
+width:150px; 
+height: 140px; 
+align-items: center;
+font-weight:bold;
+padding: 20px; 
+ text-align: center; 
+ background-color: white;
+transition: 0.3s; 
+flex-direction: column; /*made items stick vertically*/ 
+} 
+.box:hover{
+background-color: rgb(220, 217, 217);
+ } 
+.emoji{ 
+margin-top:auto; 
+font-size: 4em;
+text-align: center; 
+align-items: center; 
+flex-direction: column; 
+display: flex;
+} 
+ /*packages section*/ 
+.packages{ 
+  text-align: center; 
+  font-size: 15px;
+  color: rgb(82, 80, 80);
+  font-family: sans-serif;
+  font-weight: lighter; 
+            } 
+  .pcontainer{ 
+  align-items: center; 
+  display: flex; 
+  justify-content: center; /* center all packages horizontally */ 
+  gap: 30px; 
+  text-align: center; 
+  margin-bottom: 50px; 
+  flex-wrap: wrap; /* wrap to next line if screen is small */
+  } 
+ .cost{
+   margin-bottom: 10px; 
+ text-align: center; 
+ align-items: center; 
+   font-size:1.5em; 
+  color: rgb(192, 172, 172)
+    }
+  .button-packages{ 
+  background-color:rgba(26, 26, 65, 0.661); 
+   border-radius: 10px;
+   width:90px; 
+  border-width:0.5px; 
+  color:white; 
+  height:20px;
+  text-align: center; 
+ align-items: center;
+   flex-direction: column;margin-top:10px;
+   } 
+   
